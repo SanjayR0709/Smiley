@@ -1,0 +1,28 @@
+
+var c = document.getElementById("myCanvas");
+var ctx = c.getContext("2d");
+ctx.beginPath();
+ctx.arc(150, 140, 120, 0, 2 * Math.PI);
+ctx.fillStyle = "blue";
+ctx.fill();
+ctx.beginPath();
+ctx.arc(110, 130, 14, 0, 2 * Math.PI);
+ctx.fillStyle = "black";
+ctx.fill();
+ctx.beginPath();
+ctx.arc(190, 130, 14, 0, 2 * Math.PI);
+ctx.fill();
+ctx.strokeStyle = "black";
+ctx.lineWidth = 10;
+ctx.beginPath();
+ctx.moveTo(80, 90);
+ctx.lineTo(135, 115);
+ctx.moveTo(220, 90);
+ctx.lineTo(165, 115);
+ctx.stroke();
+ctx.beginPath();
+ctx.arc(150, 215, 45, 1.15 * Math.PI, 1.85 * Math.PI);
+ctx.stroke();
+ctx.font = "bold 18px Arial";
+ctx.textAlign = "center";
+ctx.fillText("SANJAY R", 150, 290);
